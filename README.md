@@ -12,7 +12,7 @@
 
 ## Стек технологий
 - Python 3.12
-- Django 5 + DRF
+- Django 6 + DRF
 - PostgreSQL (в Docker)
 - Djoser (Auth)
 - drf-spectacular (Swagger Docs)
